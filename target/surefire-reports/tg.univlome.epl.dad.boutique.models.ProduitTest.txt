@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+Test set: tg.univlome.epl.dad.boutique.models.ProduitTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.354 s <<< FAILURE! -- in tg.univlome.epl.dad.boutique.models.ProduitTest
+tg.univlome.epl.dad.boutique.models.ProduitTest.testEstperime_LocalDate -- Time elapsed: 0.166 s <<< ERROR!
+java.time.DateTimeException: Invalid date 'APRIL 31'
+	at java.base/java.time.LocalDate.create(LocalDate.java:459)
+	at java.base/java.time.LocalDate.of(LocalDate.java:255)
+	at tg.univlome.epl.dad.boutique.models.ProduitTest.testEstperime_LocalDate(ProduitTest.java:60)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+tg.univlome.epl.dad.boutique.models.ProduitTest.testEstperime_0args -- Time elapsed: 0.009 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "java.time.LocalDate.isBefore(java.time.chrono.ChronoLocalDate)" because "this.datePeremption" is null
+	at tg.univlome.epl.dad.boutique.models.Produit.estperime(Produit.java:49)
+	at tg.univlome.epl.dad.boutique.models.ProduitTest.testEstperime_0args(ProduitTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

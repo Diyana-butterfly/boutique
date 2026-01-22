@@ -1,0 +1,15 @@
+tg\univlome\epl\dad\boutique\models\Personne.class
+tg\univlome\epl\dad\boutique\models\Employe.class
+tg\univlome\epl\dad\boutique\models\Produit.class
+tg\univlome\epl\dad\boutique\models\Client.class
+tg\univlome\epl\dad\boutique\service\EmployeService.class
+tg\univlome\epl\dad\boutique\service\CategorieService.class
+tg\univlome\epl\dad\boutique\models\ProduitAchete.class
+tg\univlome\epl\dad\boutique\service\ClientService.class
+tg\univlome\epl\dad\boutique\models\Categorie.class
+tg\univlome\epl\dad\boutique\models\Achat.class
+tg\univlome\epl\dad\boutique\service\ProduitService.class
+tg\univlome\epl\dad\boutique\Boutique.class
+tg\univlome\epl\dad\boutique\service\AchatService.class
+tg\univlome\epl\dad\boutique\service\PersonneService.class
+tg\univlome\epl\dad\boutique\service\ProduitAcheteService.class
